@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue library="false" id="4d13-3f0c-7483-9f93" name="Petra" gameSystemId="sys-ec75-5830-8ad4-0b28" gameSystemRevision="1" revision="7" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <sharedSelectionEntries>
+    <selectionEntry type="model" import="true" name="Silas Black" hidden="false" id="fa06-147b-5a2e-24b6">
+      <infoLinks>
+        <infoLink name="Silas Black" id="3a72-ec50-b30c-0442" hidden="false" type="profile" targetId="df49-8a40-dd82-bbd3"/>
+        <infoLink name="Flurry" id="65ff-a611-cb77-3ad1" hidden="false" type="profile" targetId="56fa-135e-e13f-26bd"/>
+        <infoLink name="Blink" id="3726-0f17-1825-7171" hidden="false" type="profile" targetId="cb68-5b6b-0450-cc8f"/>
+        <infoLink name="Don&apos;t Die Easy " id="0b1b-3610-d0de-b19f" hidden="false" type="profile" targetId="1df9-d1f0-3fba-3020"/>
+      </infoLinks>
+      <entryLinks>
+        <entryLink import="true" name="Particular" hidden="false" id="2891-7570-805a-8b3d" type="selectionEntry" targetId="9579-1979-5d9b-0a57">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="ff16-b1f2-ea4e-7a97-min"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ff16-b1f2-ea4e-7a97-max"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <categoryLinks>
+        <categoryLink targetId="42a3-afd9-576f-3214" id="b098-10a1-844b-638a" primary="true" name="Captain"/>
+      </categoryLinks>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Particular" hidden="false" id="9579-1979-5d9b-0a57">
+      <categoryLinks>
+        <categoryLink targetId="0f5c-7fc3-c0f1-9a74" id="d5c9-aa02-8b40-c0bc" primary="true" name="Digital"/>
+      </categoryLinks>
+      <infoLinks>
+        <infoLink name="Particular" id="b228-1c46-c1b8-818f" hidden="false" type="profile" targetId="2fdd-30f2-b5c1-15e0"/>
+        <infoLink name="Voltaic" id="90c5-2121-3d8c-4889" hidden="false" type="rule" targetId="d4c5-1fbf-15fb-4204"/>
+      </infoLinks>
+    </selectionEntry>
+  </sharedSelectionEntries>
+  <sharedProfiles>
+    <profile name="Silas" typeId="54ce-d8c9-3410-e05f" typeName="Unit" hidden="false" id="df49-8a40-dd82-bbd3">
+      <characteristics>
+        <characteristic name="MOVE" typeId="b3c4-6bfc-af07-5c06">8</characteristic>
+        <characteristic name="RNG" typeId="58fc-b6d3-b207-81a9">1</characteristic>
+        <characteristic name="ML" typeId="ab3e-9444-82d4-7906">4</characteristic>
+        <characteristic name="CTRL" typeId="b3cb-9285-bd1a-d258">2</characteristic>
+        <characteristic name="AG" typeId="295a-2ca9-2a6f-d49b">3</characteristic>
+        <characteristic name="PHYS" typeId="8c20-a95b-6929-00d2">3</characteristic>
+        <characteristic name="SIZE" typeId="d37c-5745-c28e-1bbe">2</characteristic>
+        <characteristic name="ARM" typeId="29bc-7d07-1284-c0c2">2</characteristic>
+        <characteristic name="TOL" typeId="f05a-7ad0-3669-f14d">1</characteristic>
+        <characteristic name="RFLX" typeId="e2ab-1832-0c2e-2894">8</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Particular" typeId="12f2-3599-2680-81cc" typeName="Melee Weapons" hidden="false" id="2fdd-30f2-b5c1-15e0">
+      <characteristics>
+        <characteristic name="RNG" typeId="fbc0-5ac2-0ce4-08c5">2&quot;</characteristic>
+        <characteristic name="TN" typeId="d811-a183-559c-00aa">7</characteristic>
+        <characteristic name="DMG" typeId="c243-3b03-e698-0ca4">4-KO</characteristic>
+        <characteristic name="Description" typeId="bec2-e8b3-b32e-e143"/>
+      </characteristics>
+    </profile>
+    <profile name="Flurry" typeId="f8ac-266a-92fb-a4e9" typeName="Quantum Abilities" hidden="false" id="56fa-135e-e13f-26bd">
+      <characteristics>
+        <characteristic name="Cost" typeId="5cbc-eebc-b1a2-aa69">5</characteristic>
+        <characteristic name="Description" typeId="7928-8b4e-8218-7426">After damaging a target. Make an attack.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Blink" typeId="f8ac-266a-92fb-a4e9" typeName="Quantum Abilities" hidden="false" id="cb68-5b6b-0450-cc8f">
+      <characteristics>
+        <characteristic name="Cost" typeId="5cbc-eebc-b1a2-aa69">10</characteristic>
+        <characteristic name="Description" typeId="7928-8b4e-8218-7426">After winning a Check. If this Unit has a Speed Link value of at least 20, Place it anwhere within its current Trigger Zone.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Don&apos;t Die Easy " typeId="f8ac-266a-92fb-a4e9" typeName="Quantum Abilities" hidden="false" id="1df9-d1f0-3fba-3020">
+      <characteristics>
+        <characteristic name="Cost" typeId="5cbc-eebc-b1a2-aa69">20</characteristic>
+        <characteristic name="Description" typeId="7928-8b4e-8218-7426">When Downed. Remove Downed, gain 1 HP.</characteristic>
+      </characteristics>
+    </profile>
+  </sharedProfiles>
+  <entryLinks>
+    <entryLink import="true" name="Silas Black" hidden="false" id="0c1e-88a9-8f9f-94d4" targetId="fa06-147b-5a2e-24b6" type="selectionEntry"/>
+  </entryLinks>
+</catalogue>
